@@ -12,16 +12,6 @@ I'm an adaptable and results-driven Mechanical Engineering undergraduate at IIT 
 - 💻 I have experience as a Software Developer Intern at Vibrantmind Technologies Pvt. Ltd., where I am currently working on real world projects involving React.js, Flutter, and Firebase.
 
 ---
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ak-soni2&show_icons=true&theme=tokyonight&count_private=true" alt="Akshay's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ak-soni2&layout=compact&theme=tokyonight" alt="Top Languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ak-soni2&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-*Note: Top languages is only a metric of the languages my public code consists of and doesn't reflect my experience or skill level.*
----
 ## 🛠️ Technical Toolkit
 
 My expertise spans across various domains, allowing me to build robust and dynamic applications:
